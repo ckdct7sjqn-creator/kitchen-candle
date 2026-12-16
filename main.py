@@ -2,13 +2,16 @@
 
 import os
 
-TEXT = """Mahogany Teakwood-Inspired Candle (one 200 g tin)
-Wax: 180 g soy wax flakes + 10 g beeswax. Fragrance: 18 g (9% load) — mahogany 7 g, black teakwood 5 g, dark oak 3 g, frosted lavender 3 g. Wick: 1 braided cotton wick, 2.5 g (7 cm tin); for a 300 g jar use two 1.2 g wicks.
-1. Melt both waxes in a double boiler at 75°C; stir until clear.
-2. Cool to 60°C, add the fragrance blend, stir gently for 60 s.
-3. Pour into a clean tin at 55°C, leaving 1 cm headspace; centre the wick.
-4. Cure uncovered 7 days at room temperature before lighting.
-Safety: never leave a burning candle unattended; trim the wick to 5 mm before each burn and stop at 1 cm of wax."""
+TEXT = """MAHOGANY TEAKWOOD-INSPIRED TIN CANDLE — 208.8 g, 7 cm tin, from its public notes
+Notes: rich mahogany, black teakwood, dark oak, frosted lavender. Lavender lifts the top, mahogany and teakwood carry the heart, dark oak anchors the base.
+Blend 18 g = 9.5% of wax: mahogany 40% 7.2 g · black teakwood 25% 4.5 g · dark oak 15% 2.7 g · frosted lavender 20% 3.6 g.
+Wax: 180 g soy flakes + 10 g beeswax (190 g). Wick: 1 braided cotton wick, 0.8 g, 15 cm; trim to 5 mm.
+Steps:
+1. Melt the waxes in a double boiler to 82°C; stir 30 s.
+2. Cool to 62°C; add the 18 g blend; stir 30 s.
+3. Pour into the 7 cm tin at 57°C; leave 10 mm headspace; centre the wick.
+4. Cure 7 days (168 h) at 20–22°C.
+Safety: first burn 2 h until the melt pool reaches the rim; never burn unattended; stop at 10 mm wax."""
 
 
 def main() -> None:
